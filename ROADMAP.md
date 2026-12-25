@@ -1,3 +1,5 @@
+> **HISTORICAL IMPLEMENTATION REPORT — NOT A PRODUCTION-READINESS APPROVAL (reviewed 2026-12-25).**
+> The S01–S26 completion statement, 10-crate count and 80/80 test result describe a historical report dated 2026-09-12. They do not establish the current state of `globus-os`, physical-hardware support, persistent storage, security review or release readiness. The same document records the GATE-KAI-001 review as 5 PASS / 4 PARTIAL / 3 OPEN; that review is not a release approval. Current ShivaCore/GlobusOS implementation authority is `globus-os`; this repository is the installer/build/deployment output. Current delivery status must be established from exact canonical HEAD SHAs and CI evidence in the ecosystem Delivery Registry.
 ---
 document_id: ATC-DOC-RDM-001
 title: Repository Roadmap
